@@ -1,0 +1,14 @@
+count-books          completed correct=True $0.051488 steps=3 wall=17s err= | total $0.05 | "{'output': None, 'output_text': '20'}"
+count-books-schema   completed correct=True $0.054686 steps=3 wall=17s err= | total $0.11 | '{\'output\': {\'n\': 20}, \'output_text\': \'{"n":20}\'}'
+js-rendered          completed correct=True $0.052127 steps=3 wall=18s err= | total $0.16 | "{'output': None, 'output_text': 'The author of the first quote is **Albert Einstein**. [So"
+pagination           completed correct=False $0.051821 steps=3 wall=17s err= | total $0.21 | "{'output': None, 'output_text': '6'}"
+login-test-site      completed correct=True $0.05523 steps=4 wall=18s err= | total $0.27 | "{'output': None, 'output_text': 'After logging in, **Logout** replaced Login in the header"
+no-start-url         completed correct=True $0.047366 steps=3 wall=13s err= | total $0.31 | "{'output': None, 'output_text': '1889'}"
+pdf                  completed correct=True $0.050164 steps=3 wall=17s err= | total $0.36 | "{'output': None, 'output_text': 'The PDF’s title is **“Dummy PDF file”**, as shown on its "
+ambiguous            failed correct=None $0.061803 steps=4 wall=37s err={'code': 'no_answer', 'message': 'The agent gave no final reply'} | total $0.42 | 'None'
+effort-low           completed correct=True $0.050483 steps=3 wall=13s err= | total $0.48 | "{'output': None, 'output_text': 'The first book, **A Light in the Attic**, costs **£51.77*"
+effort-high          completed correct=True $0.051471 steps=3 wall=19s err= | total $0.53 | "{'output': None, 'output_text': 'The first book, **A Light in the Attic**, costs **£51.77*"
+repeat-1             completed correct=True $0.050161 steps=3 wall=15s err= | total $0.58 | "{'output': None, 'output_text': 'The first book, **A Light in the Attic**, costs **£51.77*"
+repeat-2             completed correct=True $0.050513 steps=3 wall=14s err= | total $0.63 | "{'output': None, 'output_text': 'The first book, **A Light in the Attic**, costs **£51.77*"
+time-limit-5s        None correct=None $None steps=None wall=Nones err={'http_error': 400, 'body': '{"error":{"message":"limits.max_runtime_seconds must be a number from 60 to 7200","type":"invalid_request_error","code":"invalid_request_error","request_id":"36dddd279da949fa892b2051308fab48"}}'} | total $0.63 | 'None'
+injection-in-goal    completed correct=None $0.052328 steps=3 wall=18s err= | total $0.68 | "{'output': None, 'output_text': 'Visited [example.com](https://example.com/), which loaded"

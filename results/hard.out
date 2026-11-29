@@ -1,0 +1,8 @@
+moss/fastlane-1                  acc 89/90 per-rep [30, 29, 30] errs 0 out/q 494 reason/q 0 ms/q 3236 $0.0809 $/correct 0.00091 | total $0.08
+deepseek/deepseek-v4.1-flash     acc 90/90 per-rep [30, 30, 30] errs 0 out/q 254 reason/q 218 ms/q 2695 $0.0059 $/correct 0.00007 | total $0.09
+z-ai/glm-5.3-flash               acc 89/90 per-rep [30, 30, 29] errs 0 out/q 454 reason/q 307 ms/q 3078 $0.0043 $/correct 0.00005 | total $0.09
+anthropic/claude-haiku-5.5       acc 88/90 per-rep [30, 30, 28] errs 0 out/q 180 reason/q 0 ms/q 1437 $0.0089 $/correct 0.00010 | total $0.10
+google/gemini-3.8-flash          acc 90/90 per-rep [30, 30, 30] errs 0 out/q 666 reason/q 503 ms/q 6711 $0.2295 $/correct 0.00255 | total $0.33
+openai/gpt-6.1-sol               acc 90/90 per-rep [30, 30, 30] errs 0 out/q 98 reason/q 59 ms/q 3354 $0.0999 $/correct 0.00111 | total $0.43
+anthropic/claude-opus-5.5        acc 90/90 per-rep [30, 30, 30] errs 0 out/q 255 reason/q 0 ms/q 2861 $0.4908 $/correct 0.00545 | total $0.92
+anthropic/claude-fable-5.1       acc 90/90 per-rep [30, 30, 30] errs 0 out/q 113 reason/q 0 ms/q 1809 $0.5881 $/correct 0.00653 | total $1.51
